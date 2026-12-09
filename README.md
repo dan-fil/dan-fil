@@ -1,16 +1,13 @@
-## Hi there 👋
+# Daniel
 
-<!--
-**dan-fil/dan-fil** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software engineer and doctoral researcher in Information Systems and Technologies.
 
-Here are some ideas to get you started:
+My work focuses on intelligent information systems, applied machine learning and software architecture.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical interests
+
+- Human Digital Twins and multimodal data integration
+- Intelligent decision-support systems
+- Distributed computing and sensor data processing
+- Time-series forecasting and neural networks
+- Backend systems and software architecture
